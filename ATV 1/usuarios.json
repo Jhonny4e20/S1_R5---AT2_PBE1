@@ -1,0 +1,13 @@
+[
+  {
+    "usuario": "Joao Pedro",
+    "email": "joao.kovalski@alunosenai.com",
+    "senha": 12345
+  },
+  
+  {
+    "usuario": "Miguel Sella",
+    "email": "miguel.sella@alunosenai.com",
+    "senha": 123456
+  }
+]
